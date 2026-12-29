@@ -1,0 +1,11 @@
+{
+  "name": "hemo",
+  "private": true,
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "npm ci --prefix backend --omit=dev && npm ci --prefix frontend && npm run build --prefix frontend",
+    "start": "node backend/server.js",
+    "migrate": "npm run migrate --prefix backend",
+    "create-admin": "npm run create-admin --prefix backend"
+  }
+}
